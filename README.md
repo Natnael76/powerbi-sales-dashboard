@@ -1,7 +1,7 @@
 # Sales Performance Dashboard (Power BI)
 
 ## Overview
-This project is an interactive business intelligence dashboard built using Microsoft Power BI to analyze sales performance data. The dashboard provides insights into revenue trends, product category performance, and regional sales metrics to support data-driven decision-making.
+This project is an interactive business intelligence dashboard built using Microsoft Power BI to analyze $2.26M in sales across 4 regions and 3 product categories. The dashboard provides insights into revenue trends, product category performance, and regional sales metrics to support data-driven decision-making.
 
 ## Objectives
 - Analyze sales performance across time and product categories
@@ -42,7 +42,8 @@ This project is an interactive business intelligence dashboard built using Micro
 - Investigate causes of declining sales trends
 - Implement targeted marketing strategies by region
 
-## Project Structure
+## Related Project
+SQL analysis of a transactional sales database (multi-table joins across 2,240 line items from 24 countries): [sql-business-analysis](https://github.com/Natnael76/sql-business-analysis)
 
 ## Screenshots
 
